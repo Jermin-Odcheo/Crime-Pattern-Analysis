@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.idea/
+.python-deps/
+.venv/
+__pycache__/
+*.tsbuildinfo
+
+# Local notebook state and regenerated research outputs
+.ipynb_checkpoints/
+data/processed/Regenerated_Arrest_Data.csv
+
+# Local environment and Python tooling
+.env
+.env.*
+!.env.example
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
